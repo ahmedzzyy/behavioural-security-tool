@@ -1,0 +1,249 @@
+{
+  "apk_path": "data/benign_apks/org.videolan.vlc_3.6.5-13060508_minAPI17(x86_64)(nodpi)_apkmirror.com.apk",
+  "apk_name": "org.videolan.vlc_3.6.5-13060508_minAPI17(x86_64)(nodpi)_apkmirror.com",
+  "timestamp": "2025-11-10T16:32:12.807000",
+  "version": "0.2.0",
+  "static_analysis": {
+    "package_name": "org.videolan.vlc",
+    "app_name": "VLC",
+    "permissions": [
+      "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+      "com.android.providers.tv.permission.READ_EPG_DATA",
+      "org.videolan.vlc.MEDIA",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.READ_MEDIA_IMAGES",
+      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+      "org.videolan.vlc.permission.BIND_DATA_CONSUMER",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.POST_NOTIFICATIONS",
+      "org.videolan.vlc.permission.READ_EXTENSION_DATA",
+      "org.videolan.vlc.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "android.permission.INTERNET",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.READ_MEDIA_AUDIO",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "com.android.providers.tv.permission.WRITE_EPG_DATA",
+      "android.permission.WRITE_SETTINGS",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "android.permission.WAKE_LOCK",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.MANAGE_EXTERNAL_STORAGE",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.VIBRATE",
+      "android.permission.CHANGE_NETWORK_STATE",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.READ_LOGS",
+      "android.permission.READ_MEDIA_VIDEO",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.BLUETOOTH_CONNECT",
+      "android.permission.BLUETOOTH"
+    ],
+    "sensitive_permissions": [
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.INTERNET",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.WRITE_EXTERNAL_STORAGE"
+    ],
+    "permission_count": 30,
+    "sensitive_permission_count": 4,
+    "activities": [
+      "org.videolan.vlc.gui.PinCodeActivity",
+      "org.videolan.vlc.gui.OTPCodeActivity",
+      "org.videolan.vlc.gui.AuthorsActivity",
+      "org.videolan.vlc.gui.FeedbackActivity",
+      "org.videolan.vlc.gui.SearchActivity",
+      "org.videolan.vlc.gui.BetaWelcomeActivity",
+      "org.videolan.vlc.gui.browser.FilePickerActivity",
+      "org.videolan.vlc.gui.preferences.PreferencesActivity",
+      "org.videolan.vlc.gui.preferences.search.PreferenceSearchActivity",
+      "org.videolan.television.ui.MainTvActivity",
+      "org.videolan.vlc.gui.video.VideoPlayerActivity",
+      "org.videolan.television.ui.OnboardingActivity",
+      "org.videolan.vlc.gui.DialogActivity",
+      "org.videolan.television.ui.dialogs.ConfirmationTvActivity",
+      "org.videolan.vlc.widget.MiniPlayerConfigureActivity",
+      "org.videolan.television.ui.DetailsActivity",
+      "org.videolan.vlc.gui.video.benchmark.BenchActivity",
+      "org.videolan.television.ui.MediaScrapingTvshowDetailsActivity",
+      "org.videolan.vlc.gui.DebugLogActivity",
+      "org.videolan.television.ui.browser.VerticalGridActivity",
+      "androidx.car.app.CarAppPermissionActivity",
+      "org.videolan.television.ui.details.MediaListActivity",
+      "org.videolan.television.ui.browser.TVActivity",
+      "org.videolan.television.ui.MediaScrapingTvActivity",
+      "org.videolan.television.ui.SearchActivity",
+      "org.videolan.television.ui.preferences.PreferencesActivity",
+      "org.videolan.television.ui.AboutActivity",
+      "org.videolan.television.ui.ColorPickerActivity",
+      "org.videolan.vlc.remoteaccessserver.gui.remoteaccess.RemoteAccessShareActivity",
+      "org.videolan.vlc.remoteaccessserver.gui.remoteaccess.onboarding.RemoteAccessOnboardingActivity",
+      "org.videolan.moviepedia.ui.MediaScrapingActivity",
+      "org.videolan.vlc.StartActivity",
+      "org.videolan.vlc.gui.InfoActivity",
+      "org.videolan.vlc.gui.MainActivity",
+      "org.videolan.vlc.gui.onboarding.OnboardingActivity",
+      "org.videolan.vlc.gui.SecondaryActivity",
+      "org.videolan.vlc.gui.HeaderMediaListActivity",
+      "org.videolan.television.ui.audioplayer.AudioPlayerActivity",
+      "org.videolan.vlc.gui.LibrariesActivity"
+    ],
+    "services": [
+      "org.videolan.vlc.car.VLCCarService",
+      "org.videolan.vlc.RecommendationsService",
+      "org.videolan.vlc.MediaParsingService",
+      "org.videolan.vlc.PreviewVideoInputService",
+      "org.videolan.vlc.DebugLogService",
+      "androidx.room.MultiInstanceInvalidationService",
+      "org.videolan.vlc.remoteaccessserver.RemoteAccessService",
+      "org.videolan.vlc.PlaybackService"
+    ],
+    "receivers": [
+      "org.videolan.vlc.widget.VLCAppWidgetProviderBlack",
+      "androidx.media.session.MediaButtonReceiver",
+      "org.videolan.vlc.TvReceiver",
+      "org.videolan.vlc.widget.MiniPlayerAppWidgetProvider",
+      "org.videolan.vlc.StoragesMonitor",
+      "androidx.car.app.notification.CarAppNotificationBroadcastReceiver",
+      "androidx.profileinstaller.ProfileInstallReceiver",
+      "org.videolan.vlc.widget.VLCAppWidgetProviderWhite"
+    ],
+    "providers": [
+      "androidx.startup.InitializationProvider",
+      "androidx.car.app.connection.provider",
+      "org.videolan.television.util.TVSearchProvider",
+      "org.videolan.vlc.FileProvider",
+      "org.videolan.vlc.ArtworkProvider",
+      "androidx.core.content.FileProvider"
+    ],
+    "component_count": 55,
+    "sensitive_apis": {
+      "telephony": [
+        "<init>",
+        "getImei",
+        "getSubscriptionId",
+        "getPhoneType",
+        "getDeviceId"
+      ],
+      "location": [
+        "setMslAltitudeMeters",
+        "tryRequestLocationUpdates",
+        "lambda$onGnssMeasurementsReceived$0$androidx-core-location-LocationManagerCompat$GnssMeasurementsTransport",
+        "lambda$onSatelliteStatusChanged$3$androidx-core-location-LocationManagerCompat$PreRGnssStatusTransport",
+        "removeMslAltitude"
+      ],
+      "contacts": [],
+      "sms": [],
+      "network": [
+        "closeAllSessions",
+        "isReusePort",
+        "protocolViolation",
+        "bindDomainSocket",
+        "buildHandshakeException"
+      ],
+      "camera": []
+    },
+    "static_risk_score": 35,
+    "risk_level": "LOW"
+  },
+  "dynamic_analysis": {
+    "traces": [
+      "READ_CONTACTS",
+      "ACCESS_NETWORK_STATE",
+      "CONNECT_REMOTE_SERVER",
+      "ACCESS_LOCATION",
+      "CONNECT_NETWORK"
+    ],
+    "trace_count": 5
+  },
+  "sequences": {
+    "sequences": [
+      [
+        "READ_CONTACTS",
+        "ACCESS_NETWORK_STATE"
+      ],
+      [
+        "ACCESS_NETWORK_STATE",
+        "CONNECT_REMOTE_SERVER"
+      ],
+      [
+        "CONNECT_REMOTE_SERVER",
+        "ACCESS_LOCATION"
+      ],
+      [
+        "ACCESS_LOCATION",
+        "CONNECT_NETWORK"
+      ],
+      [
+        "READ_CONTACTS",
+        "ACCESS_NETWORK_STATE",
+        "CONNECT_REMOTE_SERVER"
+      ],
+      [
+        "ACCESS_NETWORK_STATE",
+        "CONNECT_REMOTE_SERVER",
+        "ACCESS_LOCATION"
+      ],
+      [
+        "CONNECT_REMOTE_SERVER",
+        "ACCESS_LOCATION",
+        "CONNECT_NETWORK"
+      ]
+    ],
+    "sequence_count": 7
+  },
+  "detection": {
+    "verdict": "Benign",
+    "score": 0.75,
+    "method": "isolation_forest",
+    "confidence": "MEDIUM",
+    "anomaly_score": -0.5,
+    "features": {
+      "seq_count": 7,
+      "unique_count": 7,
+      "diversity": 1.0,
+      "contacts_network": 1,
+      "location_network": 1,
+      "sms_network": 0,
+      "camera_network": 0,
+      "network_frequency": 1.0
+    }
+  },
+  "report_text": "\n======================================================================\n\ud83d\udd12 BEHAVIORAL SECURITY ANALYSIS REPORT\n======================================================================\n\n\ud83d\udcf1 Application: VLC\n\ud83d\udce6 Package: org.videolan.vlc\n\n======================================================================\n\u2705 VERDICT: Benign (Confidence: MEDIUM)\n\ud83d\udcca Threat Score: 0.75 / 1.00\n\ud83d\udd0d Detection Method: isolation_forest\n\n======================================================================\n\ud83d\udccb DETAILED ANALYSIS\n======================================================================\n\n\ud83e\udde0 Behavioral Analysis:\n   \u2713 No suspicious behavioral patterns detected\n   \u2713 App behavior appears normal\n\n\ud83d\udcca Static Analysis:\n   \u2022 Risk Score: 35/100\n   \u2022 Sensitive Permissions: 4\n   \u2022 Requested Permissions:\n      - READ_EXTERNAL_STORAGE\n      - INTERNET\n      - RECORD_AUDIO\n      - WRITE_EXTERNAL_STORAGE\n\n======================================================================\n\ud83d\udca1 RECOMMENDATIONS\n======================================================================\n\n   1. \u2705 App appears safe based on behavioral analysis\n   2. Continue monitoring app behavior and permissions periodically\n   3. Keep the app updated to receive security patches\n   4. Report any suspicious behavior to the app developer or Play Store\n\n======================================================================\nReport generated by Behavioral Security Analysis Tool\n======================================================================\n",
+  "structured_report": {
+    "verdict": "Benign",
+    "threat_score": 0.75,
+    "confidence": "MEDIUM",
+    "detection_method": "isolation_forest",
+    "app_info": {
+      "package_name": "org.videolan.vlc",
+      "app_name": "VLC",
+      "sensitive_permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.INTERNET",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "static_risk_score": 35
+    },
+    "analysis_details": {
+      "matched_patterns": null,
+      "indicators": [],
+      "features": {
+        "seq_count": 7,
+        "unique_count": 7,
+        "diversity": 1.0,
+        "contacts_network": 1,
+        "location_network": 1,
+        "sms_network": 0,
+        "camera_network": 0,
+        "network_frequency": 1.0
+      }
+    },
+    "recommendations": [
+      "\u2705 App appears safe based on behavioral analysis",
+      "Continue monitoring app behavior and permissions periodically",
+      "Keep the app updated to receive security patches",
+      "Report any suspicious behavior to the app developer or Play Store"
+    ]
+  }
+}
